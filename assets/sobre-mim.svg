@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="226" viewBox="0 0 800 226">
+<rect x="0.5" y="0.5" width="799" height="225" rx="10" fill="#0B0D11" stroke="#30363D"/>
+<rect x="0" y="0" width="4" height="226" rx="2" fill="#880808"/>
+<text x="24" y="34" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#B45A5A">Perfil profissional</text>
+<text x="24" y="66" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#C9D1D9">Desenvolvedor de Software Júnior formado em Análise e Desenvolvimento de Sistemas,</text>
+<text x="24" y="90" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#C9D1D9">com experiência em desenvolvimento, manutenção, análise e testes de sistemas corporativos.</text>
+<text x="24" y="114" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#C9D1D9">Atuação prática com PHP, SQL/MySQL, regras de negócio, debugging, validação de dados e Git,</text>
+<text x="24" y="138" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#C9D1D9">além de projetos com C#, ASP.NET Core, Python, React Native, TypeScript, Expo e Cypress.</text>
+<text x="24" y="162" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#C9D1D9">Busco oportunidades em desenvolvimento, QA e TI, com foco em qualidade e confiabilidade.</text>
+<path d="M24 190 H776" stroke="#30363D"/>
+<text x="24" y="214" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#8B949E">LinkedIn: linkedin.com/in/vitor-oliveira-655453290   •   E-mail: vituoliveira94@gmail.com</text>
+</svg>

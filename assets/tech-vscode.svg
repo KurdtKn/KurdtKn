@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="VS Code">
+<rect x="0.5" y="0.5" width="47" height="47" rx="8" fill="#161B22" stroke="#30363D"/>
+<g transform="translate(12 12)" ><path d="m2 7 3-3 6 6 9-8 3 2v16l-3 2-9-8-6 6-3-3 6-5Zm13 5 4 4V8Z" fill="#23A6ED" fill-rule="evenodd"/></g>
+</svg>

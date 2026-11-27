@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<rect x=".5" y=".5" width="799" height="419" rx="12" fill="#0B0D11" stroke="#4A0404"/>
+<rect x="20" y="20" width="54" height="54" rx="9" fill="#4A0404"/>
+<path d="M34 39l13-7 13 7-13 7-13-7zm0 10l13 7 13-7" fill="none" stroke="#B45A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="43" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#E6EDF3">TaskFlow</text>
+<text x="90" y="65" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#8B949E">Aplicativo mobile full stack • Projeto de TCC</text>
+<defs><linearGradient id="g"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#880808"/></linearGradient></defs>
+<rect x="20" y="92" width="760" height="3" rx="1" fill="url(#g)"/>
+<text x="20" y="123" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D1D9">Plataforma para conectar empresas e pessoas a profissionais freelancers sob demanda,</text>
+<text x="20" y="147" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D1D9">centralizando publicação de chamados, candidatura, contratação, chat e avaliações.</text>
+<text x="20" y="182" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#B45A5A">Minha participação</text>
+<circle cx="26" cy="206" r="3" fill="#880808"/>
+<text x="42" y="211" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C9D1D9">Desenvolvimento e manutenção de APIs REST em ASP.NET Core.</text>
+<circle cx="26" cy="233" r="3" fill="#880808"/>
+<text x="42" y="238" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C9D1D9">Implementação de regras de negócio para chamados, candidaturas e contratos.</text>
+<circle cx="26" cy="260" r="3" fill="#880808"/>
+<text x="42" y="265" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C9D1D9">Integração entre frontend, API e banco de dados MySQL.</text>
+<circle cx="26" cy="287" r="3" fill="#880808"/>
+<text x="42" y="292" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C9D1D9">Fluxos de chat, avaliações, notificações e conclusão de serviços.</text>
+<circle cx="26" cy="314" r="3" fill="#880808"/>
+<text x="42" y="319" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C9D1D9">Correção de bugs, validação e testes dos principais fluxos.</text>
+<path d="M20 337 H780" stroke="#30363D"/>
+<text x="20" y="366" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#B45A5A">Stack: React Native • Expo • TypeScript • C# • ASP.NET Core • MySQL</text>
+<rect x="20" y="382" width="206" height="28" rx="5" fill="#4A0404" stroke="#880808"/>
+<text x="123" y="401" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#E6EDF3">VISUALIZAR REPOSITÓRIO</text>
+</svg>
